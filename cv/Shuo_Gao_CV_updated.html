@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Shuo Gao CV</title>
+    <style>
+      @page {
+        size: letter;
+        margin: 0.48in 0.68in 0.5in;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        color: #000;
+        font-family: "Times New Roman", Times, serif;
+        font-size: 11.2pt;
+        line-height: 1.08;
+      }
+
+      .page {
+        min-height: 9.9in;
+      }
+
+      .page + .page {
+        page-break-before: always;
+      }
+
+      h1 {
+        margin: 0 0 0.13in;
+        text-align: center;
+        font-size: 28pt;
+        font-weight: 400;
+        line-height: 1;
+      }
+
+      .contact {
+        margin-bottom: 0.12in;
+        text-align: center;
+        font-size: 11.2pt;
+      }
+
+      .section-title {
+        margin: 0.1in 0 0.06in;
+        border-bottom: 0.45pt solid #000;
+        font-size: 12.2pt;
+        font-variant: small-caps;
+        font-weight: 700;
+        letter-spacing: 0.4pt;
+      }
+
+      .entry {
+        margin: 0 0 0.12in;
+      }
+
+      .entry.compact {
+        margin-bottom: 0.075in;
+      }
+
+      .line {
+        display: flex;
+        justify-content: space-between;
+        gap: 0.18in;
+      }
+
+      .role {
+        font-weight: 700;
+      }
+
+      .place {
+        font-weight: 700;
+      }
+
+      .dates {
+        flex: 0 0 auto;
+        text-align: right;
+        white-space: nowrap;
+      }
+
+      .meta {
+        margin-top: 0.018in;
+        font-style: italic;
+      }
+
+      ul {
+        margin: 0.035in 0 0 0.15in;
+        padding: 0;
+      }
+
+      li {
+        margin: 0.032in 0;
+        padding-left: 0.025in;
+      }
+
+      .paper {
+        margin-bottom: 0.075in;
+      }
+
+      .paper-title {
+        font-weight: 700;
+      }
+
+      .paper-venue {
+        font-style: italic;
+      }
+
+      .two-col {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.18in;
+      }
+
+      .skill-row {
+        margin-bottom: 0.045in;
+      }
+
+      .skill-row strong {
+        font-weight: 700;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="page">
+        <h1>Shuo Gao</h1>
+        <div class="contact">
+          Haidian, Beijing, China&nbsp;&nbsp;|&nbsp;&nbsp;gaoshuo@ruc.edu.cn&nbsp;&nbsp;|&nbsp;&nbsp;+86 138 6335 3710
+        </div>
+
+        <div class="section-title">Education</div>
+        <div class="entry compact">
+          <div class="line">
+            <div><span class="place">Renmin University of China</span>, M.S. in Computer Science</div>
+            <div class="dates">Sept 2024 - Present</div>
+          </div>
+          <ul>
+            <li><strong>GPA:</strong> 3.66/4.0</li>
+            <li><strong>Study Area:</strong> Vision-Language Models, Multimodal Large Language Models, Computer Vision</li>
+            <li><strong>Honors and Awards:</strong> Academic Scholarship</li>
+          </ul>
+        </div>
+        <div class="entry compact">
+          <div class="line">
+            <div><span class="place">Central University of Finance and Economy</span>, B.S. in Computer Science</div>
+            <div class="dates">Sept 2020 - June 2024</div>
+          </div>
+          <ul>
+            <li><strong>GPA:</strong> 3.89/4.0, top 10%</li>
+            <li><strong>Relevant Coursework:</strong> Data Structure, Computer Network, Machine Learning, Pattern Recognition</li>
+            <li><strong>Honors and Awards:</strong> Second Prize Scholarships (2 times), Academic Scholarships (2 times)</li>
+          </ul>
+        </div>
+
+        <div class="section-title">Research Experiences</div>
+        <div class="entry">
+          <div class="line">
+            <div><span class="role">Research Intern</span>, RAIR Lab, UNC-Chapel Hill - Chapel Hill, NC, USA</div>
+            <div class="dates">Feb 2026 - Present</div>
+          </div>
+          <div class="meta">Advisor: Zhongzheng (Jason) Ren</div>
+          <ul>
+            <li>Developed <strong>FramePack-U</strong>, a training-free long-video understanding framework that compresses arbitrarily long videos into a fixed-size visual representation with constant <em>O</em>(1) memory complexity.</li>
+            <li>Designed a frame packing strategy for long-context multimodal reasoning, targeting scalable video question answering and temporal understanding without increasing visual token memory.</li>
+            <li>Authored a NeurIPS 2026 submission on constant-memory frame packing for long video understanding.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="line">
+            <div><span class="role">Research Intern</span>, 360 AI Research - Beijing, China</div>
+            <div class="dates">Oct 2025 - July 2026</div>
+          </div>
+          <div class="meta">Mentor: Jincheng Li</div>
+          <ul>
+            <li>Proposed <strong>TransDet</strong>, a unified MLLM framework that bridges semantic comprehension and precise object localization by decoupling visual encoders and task-specific heads.</li>
+            <li>Built a dual-encoder architecture integrating InternViT for multimodal understanding and OWLv2-ViT for detection, enabling feature conflict reduction between high-level reasoning and fine-grained perception.</li>
+            <li>Designed a three-stage training strategy (Alignment, Head Warm-up, Mixed Instruction Tuning) using over 1.5M mixed samples from image-text pairs, LMM instructions, and COCO.</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="line">
+            <div><span class="role">Research Intern</span>, AIM Lab, University of Amsterdam - Amsterdam, The Netherlands</div>
+            <div class="dates">Jan 2025 - June 2025</div>
+          </div>
+          <div class="meta">Mentor: Yingjun Du</div>
+        </div>
+
+        <div class="entry">
+          <div class="line">
+            <div><span class="role">Student Lab Member</span>, AIMC Lab, Renmin University of China - Beijing, China</div>
+            <div class="dates">Sept 2024 - June 2026</div>
+          </div>
+          <ul>
+            <li>Studied advanced Multimodal Large Language Models for open-world compositional zero-shot learning, evaluating whether agents such as Gemini and LLaVA can decompose attribute-object concepts.</li>
+            <li>Developed a text-driven multimodal prototype optimization method for ophthalmic multi-disease recognition, using LLM-generated hierarchical lesion descriptions for fine-grained semantic alignment.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="page">
+        <h1>Shuo Gao</h1>
+        <div class="contact">
+          Haidian, Beijing, China&nbsp;&nbsp;|&nbsp;&nbsp;gaoshuo@ruc.edu.cn&nbsp;&nbsp;|&nbsp;&nbsp;+86 138 6335 3710
+        </div>
+
+        <div class="section-title">Selected Publications and Manuscripts</div>
+        <div class="paper">
+          <div class="paper-title">Elephant in the Fridge: Constant-Memory Frame Packing for Long Video Understanding</div>
+          <div>Shuo Gao, Chenhao Zheng, Jason Ren</div>
+          <div class="paper-venue">Under review in NeurIPS 2026</div>
+        </div>
+        <div class="paper">
+          <div class="paper-title">TransDet: Unifying Multimodal Understanding and Precise Object Detection in MLLMs</div>
+          <div>Shuo Gao, Jincheng Li, Chunyu Xie, Dawei Leng, Yuhui Yin</div>
+          <div class="paper-venue">Under review in ECCV 2026</div>
+        </div>
+        <div class="paper">
+          <div class="paper-title">Not All Tokens Matter Equally: Uncertainty-Guided Test Time Prompt Adaptation for Vision-Language Models</div>
+          <div>Shuo Gao, Yingjun Du, Cees G. Snoek</div>
+          <div class="paper-venue">Under review in ECCV 2026</div>
+        </div>
+        <div class="paper">
+          <div class="paper-title">Creating a 4D Sketch from a Single Image</div>
+          <div>Jingyu Liu, Shuo Gao, Zijie Xin, Ruixiang Zhao, Bangxiang Lan, Qingwei Shen, Yuchuan Deng, Qijie Wei, Yuhan Fu, Xirong Li</div>
+          <div class="paper-venue">Under review in NeurIPS 2026</div>
+        </div>
+        <div class="paper">
+          <div class="paper-title">Text-Driven Multi-Modal Prototype Optimization for Multi-Disease Recognition on Retinal Fundus Images</div>
+          <div>Shuo Gao, Gang Yang, Yici Zhang, Jingjing Xu</div>
+          <div class="paper-venue">BIBM 2025</div>
+        </div>
+        <div class="paper">
+          <div class="paper-title">Do Multi-modal LLMs possess Compositional Zero-Shot Recognition Capabilities?</div>
+          <div>Yipeng Xu, Shuo Gao, Gang Yang, Xinyue Ju, Yici Zhang, Ruixiang Zhao, Xirong Li</div>
+          <div class="paper-venue">ICASSP 2026</div>
+        </div>
+
+        <div class="section-title">Selected Projects</div>
+        <div class="entry compact">
+          <div class="line">
+            <div><span class="role">FramePack-U</span>, Training-free Long Video Understanding</div>
+            <div class="dates">2026</div>
+          </div>
+          <ul>
+            <li>Compressed arbitrarily long videos into fixed-size visual representations for constant-memory multimodal inference.</li>
+          </ul>
+        </div>
+        <div class="entry compact">
+          <div class="line">
+            <div><span class="role">TransDet</span>, Multimodal Understanding and Object Detection</div>
+            <div class="dates">2025 - 2026</div>
+          </div>
+          <ul>
+            <li>Unified high-level MLLM comprehension with precise localization through separated visual encoders and detection heads.</li>
+          </ul>
+        </div>
+        <div class="entry compact">
+          <div class="line">
+            <div><span class="role">Uncertainty-Guided Test-Time Prompt Adaptation</span>, Vision-Language Models</div>
+            <div class="dates">2025</div>
+          </div>
+          <ul>
+            <li>Used uncertainty-aware token updates to improve CLIP adaptation across diverse unseen datasets and domains.</li>
+          </ul>
+        </div>
+        <div class="entry compact">
+          <div class="line">
+            <div><span class="role">Text-Driven Prototype Optimization</span>, Medical Image Understanding</div>
+            <div class="dates">2024 - 2025</div>
+          </div>
+          <ul>
+            <li>Generated language-driven disease and lesion prototypes for multi-disease retinal fundus image recognition.</li>
+          </ul>
+        </div>
+
+        <div class="section-title">Technical Skills</div>
+        <div class="two-col">
+          <div>
+            <div class="skill-row"><strong>Research Areas:</strong> Multimodal LLMs, Vision-Language Models, Computer Vision, Test-Time Adaptation, Object Detection, Medical Image Analysis, Long Video Understanding</div>
+            <div class="skill-row"><strong>Modeling:</strong> InternVL/InternViT, OWLv2, mixed instruction tuning</div>
+          </div>
+          <div>
+            <div class="skill-row"><strong>Programming:</strong> Python, PyTorch, deep learning training and evaluation pipelines</div>
+            <div class="skill-row"><strong>Data:</strong> Image-text data, LMM instructions, COCO-style detection data, cross-dataset and domain generalization benchmarks</div>
+          </div>
+        </div>
+
+        <div class="section-title">Honors and Awards</div>
+        <ul>
+          <li><strong>Renmin University of China:</strong> Academic Scholarship</li>
+          <li><strong>Central University of Finance and Economy:</strong> Second Prize Scholarships (2 times), Academic Scholarships (2 times)</li>
+          <li><strong>Academic Standing:</strong> Undergraduate GPA 3.89/4.0, top 10%</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
