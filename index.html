@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A6%89%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylesheet.css?v=20260917-1">
+    <script type="text/javascript">
+      function copyEmail(event) {
+        event.preventDefault();
+        var email = "gaoshuo@ruc.edu.cn";
+        var link = event.currentTarget;
+        var originalText = link.textContent;
+
+        function showCopied() {
+          link.textContent = "Email copied";
+          window.setTimeout(function() {
+            link.textContent = originalText;
+          }, 1500);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(showCopied, function() {
+            window.prompt("Copy email address:", email);
+          });
+        } else {
+          window.prompt("Copy email address:", email);
+        }
+      }
+
+      function copyPhotoEmail(button) {
+        var email = button.dataset.email;
+        var originalText = button.textContent;
+
+        function showCopied() {
+          button.textContent = "Copied!";
+          button.classList.add("copied");
+          window.setTimeout(function() {
+            button.textContent = originalText;
+            button.classList.remove("copied");
+          }, 1500);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(showCopied, function() {
+            window.prompt("Copy email address:", email);
+          });
+        } else {
+          window.prompt("Copy email address:", email);
+        }
+      }
+    </script>
+    <title>Shuo Gao - Homepage</title>
+  </head>
+  <body>
+    <table class="page-shell" border="0" align="center" cellspacing="0" cellpadding="0">
+      <tr>
+      <td>
+        <table class="intro-table" width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+        <tr>
+          <td width="67%" valign="middle">
+          <p align="center">
+            <name>Shuo Gao</name>
+          </p>
+          <p>
+            I am a Computer Science M.S. student at <a href="https://www.ruc.edu.cn/"><strong>Renmin University of China</strong></a>. My research focuses on multimodal learning and Vision-Language Models. I am also interested and working on robotics.
+          </p>
+          <p>
+            I am currently a research intern at <a href="https://jason718.github.io/rair-lab/"><strong>RAIR Lab</strong></a>, UNC-Chapel Hill, advised by Professor <a href="https://jason718.github.io/"><strong>Zhongzheng (Jason) Ren</strong></a>. Previously, I have also worked at <a href="https://research.360.cn/"><strong>360 AI Research</strong></a>, the <a href="https://ivi.fnwi.uva.nl/aimlab/"><strong>AIM Lab</strong></a> at the University of Amsterdam, and the <a href="https://ruc-aimc-lab.github.io/"><strong>AIMC Lab</strong></a> at Renmin University of China.
+          </p>
+          <!-- <p>
+            Previously, I received my B.S. in Computer Science from <strong>Central University of Finance and Economy</strong>. I am interested in building multimodal systems that reason, adapt, and localize reliably across domains.
+          </p> -->
+          <p align=center>
+            <a href="mailto:gaoshuo@ruc.edu.cn" onclick="copyEmail(event)" title="Copy gaoshuo@ruc.edu.cn">Email</a> &nbsp|&nbsp
+            <a href="data/Shuo_Gao_CV.pdf">CV</a> &nbsp|&nbsp
+            <a href="https://scholar.google.com/citations?user=k2mk05wAAAAJ&hl=zh-CN">Google Scholar</a> &nbsp|&nbsp
+            <a href="https://x.com/shuo_gao0112">X</a>
+          </p>
+          </td>
+          <td width="33%">
+            <img src="pic.jpeg" width="250" alt="profile image" class="profile-pic">
+            <button type="button" class="photo-email" data-email="gaoshuo@ruc.edu.cn" onclick="copyPhotoEmail(this)" title="Copy email address">gaoshuo AT ruc DOT edu DOT cn</button>
+            <button type="button" class="photo-email" data-email="gaoshuo0112@gmail.com" onclick="copyPhotoEmail(this)" title="Copy email address">gaoshuo0112 AT gmail DOT com</button>
+          </td>
+        </tr>
+        </table>
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+        <tr>
+          <td>
+            <heading>News</heading>
+              <ul class="spaced-list">
+                <li><strong>07/2026</strong> <img src="logo/linkerbot.png" class="inline-logo" alt="Linkerbot logo">Started as an intern at <a href="https://linkerbot.cn/index"><strong>LinkerBot</strong></a>, working on Embodied Foundation Models.</li>
+                <li><strong>02/2026</strong> <img src="logo/unc.png" class="inline-logo" alt="UNC logo">Started as a research intern at <a href="https://jason718.github.io/rair-lab/"><strong>RAIR Lab</strong></a>, UNC-Chapel Hill, working on long video understanding VLMs.</li>
+                <li><strong>10/2025</strong> <img src="logo/360.webp" class="inline-logo" alt="360 logo">Started a research internship at <a href="https://research.360.cn/"><strong>360 AI Research</strong></a>, working on MLLM-based precise object detection.</li>
+                <li><strong>01/2025</strong> <img src="logo/Amsterdamuniversitylogo.svg" class="inline-logo" alt="University of Amsterdam logo">Started as a research intern at <a href="https://ivi.fnwi.uva.nl/aimlab/"><strong>AIM Lab</strong></a>, University of Amsterdam, working on uncertainty-guided test-time adaptation for VLMs.</li>
+                <li><strong>09/2024</strong> <img src="logo/Renmin_University_of_China_logo.svg.png" class="inline-logo" alt="Renmin University of China logo">Joined <strong>Renmin University of China</strong> as an M.S. student in Computer Science.</li>
+              </ul>
+          </td>
+        </tr>
+        <tr>
+          <td width="100%" valign="middle">
+            <heading id="research">Research</heading>
+            <div class="section-note">* denotes corresponding author</div>
+            <div class="section-note representative-note">Representative works are <span class="highlight-word">highlighted</span>.</div>
+          </td>
+        </tr>
+        </table>
+
+        <table class="publication-table" width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr class="publication-item selected-publication highlighted-publication highlighted-publication-first">
+            <td width="25%" style="padding-top: 20; padding-bottom: 0;">
+              <div class="one">
+                <img src="paper/framepack.png" alt="Frame packing paper preview">
+              </div>
+            </td>
+            <td valign="middle" width="75%" style="padding-top: 20; padding-bottom: 0;">
+              <papertitle><strong>Elephant in the Fridge: Constant-Memory Frame Packing for Long Video Understanding</strong></papertitle>
+              <br>
+              <strong>Shuo Gao</strong>, Chenhao Zheng, Zhongzheng Ren*
+              <br>
+              <em>Under review</em>
+              <!-- <p></p> -->
+            </td>
+          </tr>
+
+          <tr class="publication-item selected-publication highlighted-publication">
+            <td width="25%">
+              <div class="one">
+                <img src="paper/transdet.png" alt="TransDet paper preview">
+              </div>
+            </td>
+            <td valign="middle" width="75%">
+              <papertitle><strong>TransDet: Unifying Multimodal Understanding and Precise Object Detection in MLLMs</strong></papertitle>
+              <br>
+              <strong>Shuo Gao</strong>, Jincheng Li, Chunyu Xie, Tongfei Chen, Dawei Leng*, Yuhui Yin
+              <br>
+              <em>Under review</em>
+              <!-- <p></p>
+              A unified MLLM framework that decouples visual encoders and task-specific heads to bridge semantic comprehension and precise localization. -->
+            </td>
+          </tr>
+
+          <tr class="publication-item selected-publication highlighted-publication highlighted-publication-last">
+            <td width="25%">
+              <div class="one">
+                <img src="paper/ug-tpt.png" alt="UG-TPT paper preview">
+              </div>
+            </td>
+            <td valign="middle" width="75%">
+              <papertitle><strong>Not All Tokens Matter Equally: Uncertainty-Guided Test Time Prompt Adaptation for Vision-Language Models</strong></papertitle>
+              <br>
+              <strong>Shuo Gao</strong>, Yingjun Du, Cees G. Snoek*
+              <br>
+              <em>Under review</em>
+            </td>
+          </tr>
+
+          <tr class="publication-item selected-publication">
+            <td width="25%">
+              <div class="one">
+                <img src="paper/4d.png" alt="Creating a 4D Sketch paper preview">
+              </div>
+            </td>
+            <td valign="middle" width="75%">
+              <papertitle><strong>Creating a 4D Sketch from a Single Image</strong></papertitle>
+              <br>
+              Jingyu Liu, <strong>Shuo Gao</strong>, Zijie Xin, Ruixiang Zhao, Bangxiang Lan, Yuchuan Deng, Qingwei Shen, Qijie Wei, Yuhan Fu, Xirong Li*
+              <br>
+              <em>Under review</em>
+            </td>
+          </tr>
+
+          <tr class="publication-item selected-publication">
+            <td width="25%">
+              <div class="one">
+                <img src="paper/xu.png" alt="Compositional zero-shot recognition paper preview">
+              </div>
+            </td>
+            <td valign="middle" width="75%">
+              <a href="https://ieeexplore.ieee.org/document/11464961">
+                <papertitle><strong>Do Multi-modal LLMs possess Compositional Zero-Shot Recognition Capabilities?</strong></papertitle>
+              </a>
+              <br>
+              Yipeng Xu, <strong>Shuo Gao</strong>, Gang Yang*, Xinyue Ju, Yici Zhang, Ruixiang Zhao, Xirong Li
+              <br>
+              <em>IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)</em>, 2026
+              <!-- <p></p>
+              An empirical study of compositional zero-shot recognition and attribute-object reasoning in multimodal LLMs. -->
+            </td>
+          </tr>
+
+          <tr class="publication-item selected-publication">
+            <td width="25%">
+              <div class="one">
+                <img src="paper/tmpo.png" alt="Multi-modal prototype optimization paper preview">
+              </div>
+            </td>
+            <td valign="middle" width="75%">
+              <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11357097">
+                <papertitle><strong>Text-Driven Multi-Modal Prototype Optimization for Multi-Disease Recognition on Retinal Fundus Images</strong></papertitle>
+              </a>
+              <br>
+              <strong>Shuo Gao</strong>, Gang Yang*, Yici Zhang, Jingjing Xu
+              <br>
+              <em>IEEE International Conference on Bioinformatics and Biomedicine (BIBM)</em>, 2025
+              <!-- <p></p>
+              Language-driven disease and lesion prototypes for fine-grained retinal fundus image recognition. -->
+            </td>
+          </tr>
+
+         
+        </table>
+
+        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr>
+            <td>
+              <heading>Experience</heading>
+              <div class="section-note">I am deeply grateful to everyone who has hosted and mentored me for their generous support, guidance, and opportunities.</div>
+            </td>
+          </tr>
+        </table>
+
+        <table class="experience-table" width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
+          <tr>
+            <td class="experience-logo-cell">
+              <img src="logo/linkerbot_logo.png" class="experience-logo experience-logo-linkerbot" alt="LinkerBot logo">
+            </td>
+            <td class="experience-details">
+              <a href="https://linkerbot.cn/index"><papertitle>LinkerBot</papertitle></a>
+              <br><em>July 2026 - Present</em>
+              <br><strong>Intern</strong>
+              <br>Working on Embodied Foundation Models and World Action Models for Dexterous Manipulations.
+            </td>
+          </tr>
+          <!-- <tr>
+            <td class="experience-logo-cell">
+              <img src="logo/qiyuan_lab.png" class="experience-logo" alt="Qiyuan Lab logo">
+            </td>
+            <td class="experience-details">
+              <a href="https://qiyuanzp.zhiye.com/"><papertitle>Qiyuan Lab</papertitle></a>
+              <br><em>July 2026 - Present</em>
+              <br><strong>Research Intern</strong>
+              <br>Working on World Action Models.
+            </td>
+          </tr> -->
+          <tr>
+            <td class="experience-logo-cell">
+              <img src="logo/unc.png" class="experience-logo" alt="UNC logo">
+            </td>
+            <td class="experience-details">
+              <a href="https://jason718.github.io/rair-lab/"><papertitle>RAIR Lab, UNC-Chapel Hill</papertitle></a>
+              <br><em>February 2026 - Present</em>
+              <br><strong>Research Intern</strong> (remote)
+              <br>Research Advisor: <a href="https://jason718.github.io/">Zhongzheng (Jason) Ren</a>
+              <br>Working on efficient VLMs for long video understanding.
+            </td>
+          </tr>
+          <tr>
+            <td class="experience-logo-cell">
+              <img src="logo/360_ai_research.png" class="experience-logo" alt="360 AI Research logo">
+            </td>
+            <td class="experience-details">
+              <a href="https://research.360.cn/"><papertitle>360 AI Research</papertitle></a>
+              <br><em>October 2025 - June 2026</em>
+              <br><strong>Research Intern</strong>
+              <br>Research Mentor: Jincheng Li
+              <br>Working on improving the localization capability of VLMs.
+            </td>
+          </tr>
+          <tr>
+            <td class="experience-logo-cell">
+              <img src="logo/Amsterdamuniversitylogo.svg" class="experience-logo" alt="University of Amsterdam logo">
+            </td>
+            <td class="experience-details">
+              <a href="https://ivi.fnwi.uva.nl/aimlab/"><papertitle>AIM Lab, University of Amsterdam</papertitle></a>
+              <br><em>January 2025 - June 2025</em>
+              <br><strong>Research Intern</strong> (remote)
+              <br>Research Mentor: <a href="https://yingjundu.github.io/">Yingjun Du</a>
+              <br>Working on Test-time Prompt Adaptation for VLMs.
+            </td>
+          </tr>
+        </table>
+
+        <!-- <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+          <tr>
+            <td>
+              <heading>Education</heading>
+              <ul>
+                <li><strong>Renmin University of China</strong>, M.S. in Computer Science, 2024 - Present. GPA: 3.66/4.0.</li>
+                <li><strong>Central University of Finance and Economy</strong>, B.S. in Computer Science, 2020 - 2024. GPA: 3.89/4.0, top 10%.</li>
+              </ul>
+            </td>
+          </tr>
+        </table> -->
+
+        <footer class="site-footer">
+          <hr>
+          <p>
+            This homepage is inspired by <a href="https://jonbarron.info/">Jon Barron</a> and
+            <a href="https://zhoues.github.io/">Enshen Zhou</a>'s websites, and deployed on
+            <a href="https://pages.github.com/">GitHub Pages</a>.
+            <br>
+            &copy; 2026 Shuo Gao
+          </p>
+        </footer>
+
+      </td>
+      </tr>
+    </table>
+  </body>
+</html>
