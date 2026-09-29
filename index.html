@@ -7,30 +7,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="stylesheet.css?v=20260929-1">
+    <link rel="stylesheet" href="stylesheet.css?v=20260929-2">
     <script type="text/javascript">
-      function copyEmail(event) {
-        event.preventDefault();
-        var email = "gaoshuo@ruc.edu.cn";
-        var link = event.currentTarget;
-        var originalText = link.textContent;
-
-        function showCopied() {
-          link.textContent = "Email copied";
-          window.setTimeout(function() {
-            link.textContent = originalText;
-          }, 1500);
-        }
-
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(email).then(showCopied, function() {
-            window.prompt("Copy email address:", email);
-          });
-        } else {
-          window.prompt("Copy email address:", email);
-        }
-      }
-
       function copyPhotoEmail(button) {
         var email = button.dataset.email;
         var text = button.querySelector(".photo-email-text");
@@ -83,11 +61,11 @@
           <!-- <p>
             Previously, I received my B.S. in Computer Science from <strong>Central University of Finance and Economy</strong>. I am interested in building multimodal systems that reason, adapt, and localize reliably across domains.
           </p> -->
-          <p align=center>
-            <a href="mailto:gaoshuo@ruc.edu.cn" onclick="copyEmail(event)" title="Copy gaoshuo@ruc.edu.cn">Email</a> &nbsp|&nbsp
-            <a href="data/Shuo_Gao_CV.pdf">CV</a> &nbsp|&nbsp
-            <a href="https://scholar.google.com/citations?user=k2mk05wAAAAJ&hl=zh-CN">Google Scholar</a> &nbsp|&nbsp
-            <a href="https://x.com/shuo_gao0112">X</a>
+          <p align="center" class="social-links">
+            <a href="https://github.com/ZelD0n" aria-label="GitHub" title="GitHub"><img src="logo/github.svg" alt=""></a> &nbsp;|&nbsp;
+            <a href="data/Shuo_Gao_CV.pdf" aria-label="CV" title="CV"><img src="logo/cv.svg" alt=""></a> &nbsp;|&nbsp;
+            <a href="https://scholar.google.com/citations?user=k2mk05wAAAAJ&hl=zh-CN" aria-label="Google Scholar" title="Google Scholar"><img src="logo/google-scholar.svg" alt=""></a> &nbsp;|&nbsp;
+            <a href="https://x.com/shuo_gao0112" aria-label="X" title="X"><img src="logo/x.svg" alt=""></a>
           </p>
           </td>
           <td width="33%">
