@@ -228,7 +228,7 @@ span.highlight {
   justify-content: center;
   width: 30px;
   height: 30px;
-  color: #7c3aed;
+  color: #ece9fc;
   transition: opacity 180ms ease, transform 180ms ease;
 }
 
@@ -253,7 +253,7 @@ span.highlight {
 }
 
 .social-links a:hover {
-  color: #7c3aed;
+  color: #ece9fc;
   opacity: 0.7;
   transform: translateY(-2px);
 }
