@@ -219,41 +219,41 @@ span.highlight {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 28px;
+  gap: 24px;
 }
 
 .social-links a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
-  color: #111;
+  width: 30px;
+  height: 30px;
+  color: #7c3aed;
   transition: opacity 180ms ease, transform 180ms ease;
 }
 
 .social-links img {
   display: block;
-  width: 32px;
-  height: 32px;
+  width: 27px;
+  height: 27px;
   object-fit: contain;
 }
 
 .social-links a[aria-label="Google Scholar"] img {
-  width: 40px;
-  height: 40px;
+  width: 34px;
+  height: 34px;
 }
 
 .social-links .cv-mark {
   font-family: "Lato", Verdana, Helvetica, Arial, sans-serif;
-  font-size: 27px;
+  font-size: 23px;
   font-weight: 700;
   letter-spacing: -0.06em;
   line-height: 1;
 }
 
 .social-links a:hover {
-  color: #111;
+  color: #7c3aed;
   opacity: 0.7;
   transform: translateY(-2px);
 }
