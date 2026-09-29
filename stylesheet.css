@@ -215,19 +215,47 @@ span.highlight {
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
 }
 
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+}
+
 .social-links a {
   display: inline-flex;
-  vertical-align: middle;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  color: #111;
+  transition: opacity 180ms ease, transform 180ms ease;
 }
 
 .social-links img {
   display: block;
-  width: 24px;
-  height: 24px;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
 }
 
-.social-links a:hover img {
+.social-links a[aria-label="Google Scholar"] img {
+  width: 40px;
+  height: 40px;
+}
+
+.social-links .cv-mark {
+  font-family: "Lato", Verdana, Helvetica, Arial, sans-serif;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.social-links a:hover {
+  color: #111;
   opacity: 0.7;
+  transform: translateY(-2px);
 }
 
 .photo-email {
