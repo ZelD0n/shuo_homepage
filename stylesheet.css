@@ -216,7 +216,8 @@ span.highlight {
 }
 
 .photo-email {
-  display: block;
+  display: flex;
+  align-items: center;
   appearance: none;
   width: 250px;
   max-width: 100%;
@@ -240,6 +241,32 @@ span.highlight {
   content: "✉";
   margin-right: 6px;
   color: #8b5cf6;
+  flex: none;
+}
+
+.photo-email-viewport {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+}
+
+.photo-email-text {
+  display: block;
+  width: max-content;
+}
+
+.photo-email:hover .photo-email-text,
+.photo-email:focus-visible .photo-email-text {
+  animation: photo-email-scroll var(--email-scroll-duration, 3s) ease-in-out infinite alternate;
+}
+
+.photo-email.copied .photo-email-text {
+  animation: none;
+}
+
+@keyframes photo-email-scroll {
+  0%, 15% { transform: translateX(0); }
+  85%, 100% { transform: translateX(calc(-1 * var(--email-scroll-distance, 0px))); }
 }
 
 .photo-email:hover {
@@ -406,5 +433,10 @@ span.highlight {
 @media (prefers-reduced-motion: reduce) {
   heading {
     transition: none;
+  }
+
+  .photo-email:hover .photo-email-text,
+  .photo-email:focus-visible .photo-email-text {
+    animation: none;
   }
 }

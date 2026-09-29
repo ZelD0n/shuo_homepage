@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="stylesheet.css?v=20260917-1">
+    <link rel="stylesheet" href="stylesheet.css?v=20260929-1">
     <script type="text/javascript">
       function copyEmail(event) {
         event.preventDefault();
@@ -33,13 +33,14 @@
 
       function copyPhotoEmail(button) {
         var email = button.dataset.email;
-        var originalText = button.textContent;
+        var text = button.querySelector(".photo-email-text");
+        var originalText = text.textContent;
 
         function showCopied() {
-          button.textContent = "Copied!";
+          text.textContent = "Copied!";
           button.classList.add("copied");
           window.setTimeout(function() {
-            button.textContent = originalText;
+            text.textContent = originalText;
             button.classList.remove("copied");
           }, 1500);
         }
@@ -51,6 +52,14 @@
         } else {
           window.prompt("Copy email address:", email);
         }
+      }
+
+      function scrollPhotoEmail(button) {
+        var viewport = button.querySelector(".photo-email-viewport");
+        var text = button.querySelector(".photo-email-text");
+        var distance = Math.max(0, text.scrollWidth - viewport.clientWidth);
+        button.style.setProperty("--email-scroll-distance", distance + "px");
+        button.style.setProperty("--email-scroll-duration", Math.max(3, distance / 35).toFixed(1) + "s");
       }
     </script>
     <title>Shuo Gao - Homepage</title>
@@ -83,8 +92,8 @@
           </td>
           <td width="33%">
             <img src="pic.jpeg" width="250" alt="profile image" class="profile-pic">
-            <button type="button" class="photo-email" data-email="gaoshuo@ruc.edu.cn" onclick="copyPhotoEmail(this)" title="Copy email address">gaoshuo AT ruc DOT edu DOT cn</button>
-            <button type="button" class="photo-email" data-email="gaoshuo0112@gmail.com" onclick="copyPhotoEmail(this)" title="Copy email address">gaoshuo0112 AT gmail DOT com</button>
+            <button type="button" class="photo-email" data-email="gaoshuo@ruc.edu.cn" onclick="copyPhotoEmail(this)" onmouseenter="scrollPhotoEmail(this)" onfocus="scrollPhotoEmail(this)" title="Copy email address"><span class="photo-email-viewport"><span class="photo-email-text">gaoshuo AT ruc DOT edu DOT cn</span></span></button>
+            <button type="button" class="photo-email" data-email="gaoshuo0112@gmail.com" onclick="copyPhotoEmail(this)" onmouseenter="scrollPhotoEmail(this)" onfocus="scrollPhotoEmail(this)" title="Copy email address"><span class="photo-email-viewport"><span class="photo-email-text">gaoshuo0112 AT gmail DOT com</span></span></button>
           </td>
         </tr>
         </table>
