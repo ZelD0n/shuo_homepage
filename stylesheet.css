@@ -346,6 +346,12 @@ span.highlight {
   object-fit: contain;
 }
 
+.inline-logo-linkerbot {
+  height: 24px;
+  vertical-align: -6px;
+  margin-right: 4px;
+}
+
 .experience-table {
   table-layout: fixed;
   margin-bottom: 28px;
