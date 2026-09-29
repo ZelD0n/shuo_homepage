@@ -245,9 +245,14 @@ span.highlight {
   height: 34px;
 }
 
+.social-links a[aria-label="X"] img {
+  width: 24px;
+  height: 24px;
+}
+
 .social-links .cv-mark {
   font-family: "Lato", Verdana, Helvetica, Arial, sans-serif;
-  font-size: 23px;
+  font-size: 25px;
   font-weight: 700;
   letter-spacing: -0.06em;
   line-height: 1;
