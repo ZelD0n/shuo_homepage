@@ -221,6 +221,7 @@ span.highlight {
   justify-content: center;
   align-items: center;
   gap: 24px;
+  transform: translateY(58px);
 }
 
 .social-links a {
@@ -414,6 +415,10 @@ span.highlight {
 @media (max-width: 700px) {
   .page-shell {
     width: 100%;
+  }
+
+  .social-links {
+    transform: none;
   }
 
   .page-shell > tbody > tr > td > table td {
