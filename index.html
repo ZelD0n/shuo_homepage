@@ -7,7 +7,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="stylesheet.css?v=20260930-2">
+    <link rel="stylesheet" href="stylesheet.css?v=20260930-3">
+    <script src="js/visitor-stats.js?v=20260930-1" defer></script>
     <script type="text/javascript">
       function copyPhotoEmail(button) {
         var email = button.dataset.email;
@@ -290,6 +291,15 @@
 
         <footer class="site-footer">
           <hr>
+          <section class="visitor-stats" aria-label="Visitor counts and countries">
+            <div class="visitor-stats-header">
+              <span>Visitors</span>
+              <span class="visitor-totals">Today <b id="visitor-today">—</b> <span aria-hidden="true">·</span> All <b id="visitor-total">—</b></span>
+            </div>
+            <ul id="visitor-countries" class="visitor-countries" aria-label="Visitor countries" hidden></ul>
+            <p id="visitor-counter-status" role="status">Loading visitor statistics…</p>
+            <a class="visitor-stats-source" href="https://feed-pulse.com/site/zeld0n.github.io/shuo_homepage/traffic" target="_blank" rel="noopener noreferrer">Visitor locations · FeedPulse</a>
+          </section>
           <p>
             This homepage is inspired by <a href="https://jonbarron.info/">Jon Barron</a> and
             <a href="https://zhoues.github.io/">Enshen Zhou</a>'s websites, and deployed on
