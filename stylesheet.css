@@ -198,8 +198,11 @@ name {
   object-fit: contain;
 }
 
-.publication-item .one .publication-preview-compact {
-  max-width: 210px;
+.publication-item .one .publication-preview-first-page {
+  max-width: 180px;
+  border: 1px solid #e9e2f5;
+  border-radius: 3px;
+  box-shadow: 0 2px 8px rgba(76, 29, 149, 0.08);
 }
 
 .highlighted-publication > td {
