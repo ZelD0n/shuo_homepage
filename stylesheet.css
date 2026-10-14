@@ -155,7 +155,7 @@ name {
 .publication-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 10px;
+  gap: 4px 5px;
   align-items: baseline;
   margin-top: 0;
 }
