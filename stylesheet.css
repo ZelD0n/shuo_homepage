@@ -10,13 +10,13 @@ body {
 }
 
 a {
-  color: #209cef;
+  color: #7655b0;
   text-decoration: none;
 }
 
 a:focus,
 a:hover {
-  color: #f09228;
+  color: #5e3d96;
   text-decoration: none;
 }
 
@@ -169,15 +169,6 @@ name {
   color: #111;
 }
 
-.publication-table a {
-  color: #7655b0;
-}
-
-.publication-table a:hover,
-.publication-table a:focus {
-  color: #5e3d96;
-}
-
 .publication-tldr {
   margin: 8px 0 0;
   color: #444;
@@ -263,7 +254,7 @@ span.highlight {
 
 .publication-toggle-button {
   cursor: pointer;
-  color: #1772d0;
+  color: #7655b0;
   text-decoration: none;
   padding: 6px 12px;
   border-radius: 15px;
@@ -272,12 +263,12 @@ span.highlight {
 }
 
 .publication-toggle-button:hover {
-  background-color: #e9ecef;
-  color: #1772d0;
+  background-color: #f5f1fb;
+  color: #7655b0;
 }
 
 .publication-toggle-button.active {
-  background-color: #1772d0;
+  background-color: #7655b0;
   color: white;
 }
 
