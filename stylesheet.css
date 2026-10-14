@@ -198,6 +198,10 @@ name {
   object-fit: contain;
 }
 
+.publication-item .one .publication-preview-compact {
+  max-width: 210px;
+}
+
 .highlighted-publication > td {
   background-color: #f5f3ff;
   transition: background-color 180ms ease;
