@@ -161,8 +161,12 @@ name {
 }
 
 .publication-meta > em,
-.publication-meta > a {
+.publication-meta > .publication-resource {
   white-space: nowrap;
+}
+
+.publication-resource {
+  color: #111;
 }
 
 .publication-table a {
