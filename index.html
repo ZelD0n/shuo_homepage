@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="stylesheet.css?v=20260930-2">
+    <link rel="stylesheet" href="stylesheet.css?v=20261014-1">
     <script type="text/javascript">
       function copyPhotoEmail(button) {
         var email = button.dataset.email;
@@ -95,27 +95,30 @@
           <td width="100%" valign="middle">
             <heading id="research">Research</heading>
             <div class="section-note">* denotes corresponding author</div>
-            <div class="section-note recent-note">Recent works are <span class="highlight-word">highlighted</span>.</div>
           </td>
         </tr>
         </table>
 
         <table class="publication-table" width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-          <tr class="publication-item selected-publication highlighted-publication highlighted-publication-first">
+          <tr class="publication-item selected-publication">
             <td width="25%" style="padding-top: 20; padding-bottom: 0;">
               <div class="one">
                 <img src="paper/framepack.png" alt="Frame packing paper preview">
               </div>
             </td>
             <td valign="middle" width="75%" style="padding-top: 20; padding-bottom: 0;">
-              <a href="https://zeld0n.github.io/framepack-U/">
               <papertitle><strong>Elephant in the Fridge: Constant-Memory Frame Packing for Long Video Understanding</strong></papertitle>
-              </a>
               <br>
               <strong>Shuo Gao</strong>, Chenhao Zheng, Zhongzheng Ren*
               <br>
               In <em>Neural Information Processing Systems (NeurIPS)</em>, 2026
-              <!-- <p></p> -->
+              <div class="publication-links" aria-label="Publication resources">
+                <!-- Add resource URLs when available. -->
+                <span class="publication-link-placeholder">[Paper]</span>
+                <span class="publication-link-placeholder">[Project Page]</span>
+                <span class="publication-link-placeholder">[Code]</span>
+              </div>
+              <p class="publication-tldr"><strong>TL;DR:</strong> FramePack-U packs long videos into a fixed visual token budget by prioritizing relevant, diverse frames and assigning them different resolutions. It enables constant-memory video understanding with off-the-shelf VLMs, without training or architectural changes.</p>
             </td>
           </tr>
 
@@ -173,15 +176,16 @@
               </div>
             </td>
             <td valign="middle" width="75%">
-              <a href="https://ieeexplore.ieee.org/document/11464961">
-                <papertitle><strong>Do Multi-modal LLMs possess Compositional Zero-Shot Recognition Capabilities?</strong></papertitle>
-              </a>
+              <papertitle><strong>Do Multi-modal LLMs possess Compositional Zero-Shot Recognition Capabilities?</strong></papertitle>
               <br>
               Yipeng Xu, <strong>Shuo Gao</strong>, Gang Yang*, Xinyue Ju, Yici Zhang, Ruixiang Zhao, Xirong Li
               <br>
               In <em>International Conference on Acoustics, Speech, and Signal Processing (ICASSP)</em>, 2026
-              <!-- <p></p>
-              An empirical study of compositional zero-shot recognition and attribute-object reasoning in multimodal LLMs. -->
+              <div class="publication-links" aria-label="Publication resources">
+                <!-- Add the paper URL when available. -->
+                <span class="publication-link-placeholder">[Paper]</span>
+              </div>
+              <p class="publication-tldr"><strong>TL;DR:</strong> We investigate whether multimodal LLMs can recognize unseen combinations of attributes and objects. Our MP4C prompting strategy decomposes recognition into two steps, using the first prediction to guide the second.</p>
             </td>
           </tr>
 
@@ -192,15 +196,16 @@
               </div>
             </td>
             <td valign="middle" width="75%">
-              <a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11357097">
-                <papertitle><strong>Text-Driven Multi-Modal Prototype Optimization for Multi-Disease Recognition on Retinal Fundus Images</strong></papertitle>
-              </a>
+              <papertitle><strong>Text-Driven Multi-Modal Prototype Optimization for Multi-Disease Recognition on Retinal Fundus Images</strong></papertitle>
               <br>
               <strong>Shuo Gao</strong>, Gang Yang*, Yici Zhang, Jingjing Xu
               <br>
               In <em>International Conference on Bioinformatics and Biomedicine (BIBM)</em>, 2025
-              <!-- <p></p>
-              Language-driven disease and lesion prototypes for fine-grained retinal fundus image recognition. -->
+              <div class="publication-links" aria-label="Publication resources">
+                <!-- Add the paper URL when available. -->
+                <span class="publication-link-placeholder">[Paper]</span>
+              </div>
+              <p class="publication-tldr"><strong>TL;DR:</strong> TMPO uses LLM-generated descriptions of diseases and lesions to build discriminative multimodal prototypes for retinal disease recognition. Hierarchical text features align with fundus image representations to distinguish multiple diseases.</p>
             </td>
           </tr>
 

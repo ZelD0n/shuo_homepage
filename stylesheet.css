@@ -120,6 +120,28 @@ name {
   width: 66% !important;
 }
 
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-top: 4px;
+}
+
+.publication-link-placeholder {
+  color: #8b72c4;
+}
+
+.publication-tldr {
+  margin: 8px 0 0;
+  color: #444;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.publication-tldr > strong {
+  color: #6d4fa2;
+}
+
 .publication-item .one img {
   display: block;
   width: 100%;
