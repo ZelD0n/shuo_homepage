@@ -127,8 +127,13 @@ name {
   margin-top: 4px;
 }
 
-.publication-link-placeholder {
+.publication-table a {
   color: #8b72c4;
+}
+
+.publication-table a:hover,
+.publication-table a:focus {
+  color: #6d4fa2;
 }
 
 .publication-tldr {
