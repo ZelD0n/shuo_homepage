@@ -505,12 +505,28 @@ span.highlight {
     margin: 0 auto;
   }
 
+  .publication-table,
+  .publication-table > tbody,
+  .publication-year,
   .publication-item {
     display: block;
+    width: 100%;
   }
 
-  .publication-item > td {
+  .publication-table > colgroup {
+    display: none;
+  }
+
+  .publication-year > th {
     display: block;
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .publication-item > td:first-child,
+  .publication-item > td:last-child {
+    display: block;
+    box-sizing: border-box;
     width: 100% !important;
     padding: 12px 20px !important;
   }
