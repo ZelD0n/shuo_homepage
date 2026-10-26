@@ -479,6 +479,27 @@ span.highlight {
   line-height: 1.6;
 }
 
+.visitor-map {
+  box-sizing: border-box;
+  width: 360px;
+  max-width: 100%;
+  margin: 24px auto 0;
+  overflow: hidden;
+  border: 1px solid #e9e2f5;
+  border-radius: 8px;
+  background: #f5f3ff;
+  box-shadow: 0 2px 8px rgba(76, 29, 149, 0.08);
+}
+
+.visitor-map img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border: 0;
+}
+
 @media (max-width: 700px) {
   .page-shell {
     width: 100%;
