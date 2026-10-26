@@ -479,11 +479,15 @@ span.highlight {
   line-height: 1.6;
 }
 
+.visitor-section {
+  padding: 0 20px 24px;
+}
+
 .visitor-map {
   box-sizing: border-box;
   width: 360px;
   max-width: 100%;
-  margin: 24px auto 0;
+  margin: 20px auto 0;
   overflow: hidden;
   border: 1px solid #e9e2f5;
   border-radius: 8px;
