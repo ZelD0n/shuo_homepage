@@ -196,6 +196,10 @@ name {
   max-width: 180px;
 }
 
+.publication-item .one .publication-preview-ug-tpt {
+  max-width: 220px;
+}
+
 .highlighted-publication > td {
   background-color: #f5f3ff;
   transition: background-color 180ms ease;
