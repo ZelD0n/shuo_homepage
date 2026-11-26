@@ -96,6 +96,32 @@ name {
   margin-left: auto;
 }
 
+.about-notes {
+  margin: 8px 20px 0;
+}
+
+.about-note {
+  padding: 9px 14px;
+  border-radius: 4px;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.about-note + .about-note {
+  margin-top: 10px;
+}
+
+.about-note a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.about-note-conf {
+  color: #333;
+  background: #fff4e0;
+  border-left: 3px solid #f0a020;
+}
+
 .one {
   width: 100%;
   height: auto;
@@ -292,7 +318,7 @@ span.highlight {
   justify-content: center;
   align-items: center;
   gap: 24px;
-  transform: translateY(38px);
+  margin: 38px 0 16px;
 }
 
 .social-links a {
@@ -511,10 +537,12 @@ span.highlight {
 @media (max-width: 700px) {
   .page-shell {
     width: 100%;
+    table-layout: fixed;
   }
 
   .social-links {
-    transform: none;
+    gap: 16px;
+    margin-top: 24px;
   }
 
   .page-shell > tbody > tr > td > table td {
